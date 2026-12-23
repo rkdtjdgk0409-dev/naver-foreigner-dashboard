@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-22 23:45 KST",
+  "updated_at": "2026-12-23 23:36 KST",
   "source": "https://stock.naver.com/market/stock/kr/trend/foreigner?marketType=kospi&periodType=segment-1day&tradeType=0",
   "market": "KOSPI",
   "period": "1일",
   "unit": "네이버 표 표시 단위",
   "buy": [
     {
-      "name": "1 KODEX 레버리지",
-      "code": "122630",
-      "quantity": 670485,
-      "amount": 36687570000.0,
-      "total_volume": 17432292,
-      "rank": 1
-    },
-    {
-      "name": "2 셀트리온",
-      "code": "068270",
-      "quantity": 152085,
-      "amount": 32222270000.0,
-      "total_volume": 431976,
-      "rank": 2
-    },
-    {
-      "name": "3 KODEX 200선물인버스2X",
-      "code": "252670",
-      "quantity": 235538791,
-      "amount": 25569470000.0,
-      "total_volume": 5169731455,
-      "rank": 3
-    },
-    {
-      "name": "관심종목에 추가",
-      "code": "",
-      "quantity": 4,
-      "amount": 43497,
-      "total_volume": 16858380000.0,
-      "rank": 4
-    },
-    {
-      "name": "5 대한항공",
-      "code": "003490",
-      "quantity": 512772,
-      "amount": 15133810000.0,
-      "total_volume": 1480158,
-      "rank": 5
-    },
-    {
-      "name": "6 KB금융",
-      "code": "105560",
-      "quantity": 102455,
-      "amount": 14584940000.0,
-      "total_volume": 572459,
-      "rank": 6
-    },
-    {
-      "name": "7 SK텔레콤",
-      "code": "017670",
-      "quantity": 146399,
-      "amount": 10698250000.0,
-      "total_volume": 648293,
-      "rank": 7
-    },
-    {
-      "name": "8 삼성바이오로직스",
-      "code": "207940",
-      "quantity": 7441,
-      "amount": 10362950000.0,
-      "total_volume": 58667,
-      "rank": 8
-    },
-    {
-      "name": "9 현대차우",
-      "code": "005385",
-      "quantity": 51384,
-      "amount": 8029870000.0,
-      "total_volume": 120544,
-      "rank": 9
-    },
-    {
-      "name": "10 TIGER 200",
-      "code": "102110",
-      "quantity": 97296,
-      "amount": 7862540000.0,
-      "total_volume": 5005907,
-      "rank": 10
-    }
-  ],
-  "sell": [
-    {
       "name": "1 삼성전자",
       "code": "005930",
-      "quantity": 2427443,
-      "amount": 437760300000.0,
-      "total_volume": 14124846,
+      "quantity": 918557,
+      "amount": 169290280000.0,
+      "total_volume": 15976180,
       "rank": 1
     },
     {
       "name": "2 SK하이닉스",
       "code": "000660",
-      "quantity": 256614,
-      "amount": 306451890000.0,
-      "total_volume": 1761304,
+      "quantity": 88746,
+      "amount": 105161160000.0,
+      "total_volume": 1680083,
       "rank": 2
     },
     {
-      "name": "3 삼성전자우",
-      "code": "005935",
-      "quantity": 1454499,
-      "amount": 227586800000.0,
-      "total_volume": 4725196,
+      "name": "3 TIGER 200",
+      "code": "102110",
+      "quantity": 488903,
+      "amount": 39564820000.0,
+      "total_volume": 5959520,
       "rank": 3
     },
     {
-      "name": "4 삼성전기",
+      "name": "4 두산에너빌리티",
+      "code": "034020",
+      "quantity": 516835,
+      "amount": 28499180000.0,
+      "total_volume": 6352600,
+      "rank": 4
+    },
+    {
+      "name": "5 KODEX 200",
+      "code": "069500",
+      "quantity": 333094,
+      "amount": 26991120000.0,
+      "total_volume": 19125326,
+      "rank": 5
+    },
+    {
+      "name": "6 KODEX 코스닥150",
+      "code": "229200",
+      "quantity": 1258014,
+      "amount": 14813340000.0,
+      "total_volume": 37702953,
+      "rank": 6
+    },
+    {
+      "name": "7 LG씨엔에스",
+      "code": "064400",
+      "quantity": 151115,
+      "amount": 14755320000.0,
+      "total_volume": 1044157,
+      "rank": 7
+    },
+    {
+      "name": "8 셀트리온",
+      "code": "068270",
+      "quantity": 67585,
+      "amount": 14546990000.0,
+      "total_volume": 355532,
+      "rank": 8
+    },
+    {
+      "name": "9 SK텔레콤",
+      "code": "017670",
+      "quantity": 157738,
+      "amount": 11540110000.0,
+      "total_volume": 485848,
+      "rank": 9
+    },
+    {
+      "name": "10 우리금융지주",
+      "code": "316140",
+      "quantity": 329444,
+      "amount": 9867650000.0,
+      "total_volume": 1237814,
+      "rank": 10
+    }
+  ],
+  "sell": [
+    {
+      "name": "1 삼성전자우",
+      "code": "005935",
+      "quantity": 1180657,
+      "amount": 182878490000.0,
+      "total_volume": 4588319,
+      "rank": 1
+    },
+    {
+      "name": "2 삼성물산",
+      "code": "028260",
+      "quantity": 114817,
+      "amount": 36872360000.0,
+      "total_volume": 284203,
+      "rank": 2
+    },
+    {
+      "name": "3 삼성전기",
       "code": "009150",
-      "quantity": 81193,
-      "amount": 78134910000.0,
-      "total_volume": 365673,
+      "quantity": 30861,
+      "amount": 29212590000.0,
+      "total_volume": 454056,
+      "rank": 3
+    },
+    {
+      "name": "4 고려아연",
+      "code": "010130",
+      "quantity": 15644,
+      "amount": 16591170000.0,
+      "total_volume": 57798,
       "rank": 4
     },
     {
       "name": "5 현대차",
       "code": "005380",
-      "quantity": 148568,
-      "amount": 47057040000.0,
-      "total_volume": 1536074,
+      "quantity": 46955,
+      "amount": 14784290000.0,
+      "total_volume": 955991,
       "rank": 5
     },
     {
-      "name": "6 삼성SDI",
-      "code": "006400",
-      "quantity": 99121,
-      "amount": 44410270000.0,
-      "total_volume": 642758,
+      "name": "6 현대건설",
+      "code": "000720",
+      "quantity": 161445,
+      "amount": 14697410000.0,
+      "total_volume": 953652,
       "rank": 6
     },
     {
-      "name": "7 삼성물산",
-      "code": "028260",
-      "quantity": 82475,
-      "amount": 25967450000.0,
-      "total_volume": 191533,
+      "name": "7 삼성생명",
+      "code": "032830",
+      "quantity": 51984,
+      "amount": 14564870000.0,
+      "total_volume": 263398,
       "rank": 7
     },
     {
-      "name": "8 기아",
-      "code": "000270",
-      "quantity": 174704,
-      "amount": 1875850000.0,
-      "total_volume": 1154977,
+      "name": "8 SK스퀘어",
+      "code": "402340",
+      "quantity": 20063,
+      "amount": 13844720000.0,
+      "total_volume": 362158,
       "rank": 8
     },
     {
-      "name": "9 한국전력",
-      "code": "015760",
-      "quantity": 586637,
-      "amount": 15436690000.0,
-      "total_volume": 1490116,
+      "name": "9 기아",
+      "code": "000270",
+      "quantity": 107114,
+      "amount": 11778020000.0,
+      "total_volume": 949536,
       "rank": 9
     },
     {
-      "name": "10 키움증권",
-      "code": "039490",
-      "quantity": 55722,
-      "amount": 13940250000.0,
-      "total_volume": 86444,
+      "name": "10 두산",
+      "code": "000150",
+      "quantity": 17179,
+      "amount": 11495950000.0,
+      "total_volume": 75161,
       "rank": 10
     }
   ]
